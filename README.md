@@ -1,1 +1,1 @@
-# Gen-z-hire
+# Gen-z-hiring company
